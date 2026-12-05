@@ -9,7 +9,7 @@
 - Scalable web platforms  
 - API-driven business systems  
 - Multi-tenant SaaS architectures  
-- Fast frontends with Vue, Next.js, and Flutter  
+- Fast frontends with Next.js, Swift, and Kotlin  
 
 ## 💬 Ask me about
 - Laravel, Vue, Next.js, Flutter  
