@@ -13,9 +13,9 @@
 
 ## 💬 Ask me about
 - Laravel, Next.js, Swift, Kotlin, PostgreSQL  
-- Design systems and responsive, accessible interfaces with Tailwind CSS  
-- Database architecture, query performance tuning and indexing strategy  
-- API design, distributed systems and scalable cloud architecture  
+- Product UI/UX engineering: design systems, accessibility (WCAG) and performance  
+- PostgreSQL, MySQL and Redis at scale: schema design, query optimization, caching and replication  
+- REST and GraphQL API design, event-driven systems, microservices and integrations (Stripe, webhooks, SSO)  
 - Cloud infrastructure: Kubernetes on GKE, Terraform, CI/CD and zero-downtime deployments  
 - LLM integrations: RAG, embeddings and vector search, OCR, vision and speech  
 - Security audits, vulnerability assessments and secure code review  
