@@ -6,10 +6,14 @@
 </p>
 
 ## 🔧 I’m currently working on
-- Scalable web platforms  
-- API-driven business systems  
-- Multi-tenant SaaS architectures  
-- Fast frontends with Next.js, Swift, and Kotlin  
+- Scalable web platforms and multi-tenant SaaS products on Laravel and PostgreSQL  
+- Native mobile apps for iOS and Android in Swift and Kotlin  
+- Fast, SEO-friendly frontends with Next.js, server-side rendering and edge caching  
+- API-driven business systems, internal tools and Filament admin back offices  
+- Subscription billing and payments with Stripe, invoicing and tax  
+- AI features inside production products: assistants, OCR, transcription  
+- Cloud infrastructure on Kubernetes and GKE, with CI/CD pipelines  
+- Monitoring, backups and security hardening for live, high-traffic platforms  
 
 ## 💬 Ask me about
 - Laravel, Next.js, Swift, Kotlin, PostgreSQL  
@@ -28,5 +32,4 @@ Phone: **[+40760231025](tel:+40760231025)**
 ---
 
 ## About Me
-I build modern, performance-focused applications with clean structure and long-term scalability in mind.  
-My work is inspired by high-quality engineering standards similar to what we deliver at Omega Studio Software — elegant systems, smart architecture, and real-world business solutions.
+I'm a software architect and full-stack engineer, and the founder of Omega Studio Software. I turn business requirements into reliable systems: well-structured Laravel and PostgreSQL backends, fast Next.js interfaces, native Swift and Kotlin apps, and cloud infrastructure on Kubernetes that scales with the product. Over the years I have shipped SaaS platforms, marketplaces, payment flows and AI-powered tools, and I stay with them after launch to keep them secure, observable and easy to evolve. My goal is always the same: software that solves a real problem and keeps working long after the first release.
