@@ -29,5 +29,4 @@ Phone: **[+40760231025](tel:+40760231025)**
 
 ## About Me
 I build modern, performance-focused applications with clean structure and long-term scalability in mind.  
-My work is inspired by high-quality engineering standards similar to what we deliver at Omega Studio Software — elegant systems, smart architecture, and real-world business solutions.  
-From the first architecture sketch to a platform running reliably in production, I own the whole path and keep it running long after launch.
+My work is inspired by high-quality engineering standards similar to what we deliver at Omega Studio Software — elegant systems, smart architecture, and real-world business solutions.
