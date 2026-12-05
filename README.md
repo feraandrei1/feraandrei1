@@ -11,16 +11,14 @@
 - Multi-tenant SaaS architectures  
 - Fast frontends with Vue, Next.js, and Flutter  
 
-## 🌱 I’m currently learning
-- Artificial intelligence  
-- Cybersecurity  
-- Data science  
-
 ## 💬 Ask me about
 - Laravel, Vue, Next.js, Flutter  
 - TailwindCSS and modern UI workflows  
 - Database design and SQL optimizations  
 - API design and system architecture  
+- LLM integrations: RAG, embeddings and vector search, OCR, vision and speech  
+- Security audits, vulnerability assessments and secure code review  
+- Data pipelines, analytics and reporting  
 
 ## 📫 How to reach me
 Email: **feraandrei1@gmail.com**  
