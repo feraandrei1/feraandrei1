@@ -2,7 +2,7 @@
 
 ## 🚀 Languages & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,swift,kotlin,next,vue,angular,tailwind,python,django,postgres,mysql,redis,git,docker,kubernetes,gcp,nginx,aws,linux" />
+  <img src="https://skillicons.dev/icons?i=laravel,next,swift,kotlin,python,django,postgres,mysql,redis,git,docker,kubernetes,gcp,nginx,aws,linux" />
 </p>
 
 ## 🔧 I’m currently working on
